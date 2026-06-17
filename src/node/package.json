@@ -1,0 +1,19 @@
+{
+  "name": "context-work",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/node/**/*.test.js",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "neo4j-driver": "^5.0.0",
+    "@anthropic-ai/sdk": "^0.30.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}

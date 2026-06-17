@@ -1,0 +1,10 @@
+.env
+.agent_config.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+node_modules/
+dist/
+.DS_Store
+data/
